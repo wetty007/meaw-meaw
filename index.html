@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meaw Meaw</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            /* خلفية بنفسجية ناعمة */
+            background-color: #f3e8ff;
+            /* استخدام نقاط بيضاء صغيرة لتمثيل النجوم فوق الخلفية */
+            background-image: 
+                radial-gradient(#8b5cf6 1px, transparent 1px), 
+                radial-gradient(#a855f7 1px, #f3e8ff 1px);
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+            color: #4a4a4a;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1000px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: #7c3aed;
+            font-size: 52px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            text-shadow: 0 4px 12px rgba(124, 58, 237, 0.15);
+        }
+
+        header p {
+            font-size: 16px;
+            color: #6b7280;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 32px 24px;
+            box-shadow: 0 10px 25px -5px rgba(124, 58, 237, 0.1);
+            border: 1px solid rgba(124, 58, 237, 0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            line-height: 1.7;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 35px -5px rgba(124, 58, 237, 0.2);
+        }
+
+        .card h3 {
+            color: #6d28d9;
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            position: relative;
+            padding-bottom: 8px;
+        }
+
+        .card h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 35px;
+            height: 3px;
+            background: #a855f7;
+            border-radius: 2px;
+        }
+
+        .info-item {
+            margin-bottom: 12px;
+            font-size: 15px;
+            color: #4b5563;
+        }
+
+        .info-item:last-child {
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 768px) {
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Meaw Meaw ⭐️</h1>
+            <p>Welcome to the wissal information page</p>
+        </header>
+
+        <div class="cards-grid">
+            <!-- Left Card -->
+            <div class="card">
+                <p>wissal make sounds that spread positive energy and bring peace and calm into the room.</p>
+            </div>
+
+            <!-- Middle Card -->
+            <div class="card">
+                <h3>Cat Facts</h3>
+                <p class="info-item">1. wissal
+ sleep for 12 to 16 hours a day to conserve their energy.</p>
+                <p class="info-item">2. A cat's hearing is up to 4 times stronger than a human's.</p>
+            </div>
+            <!-- Right Card -->
+            <div class="card">
+                <p>wissal
+ are lovely pets that add comfort, joy, and warmth to every home.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
